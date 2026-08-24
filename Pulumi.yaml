@@ -1,0 +1,3 @@
+name: atrium-provisioning-pilot-public
+runtime: nodejs
+description: Public Atrium provisioning pilot

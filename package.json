@@ -1,0 +1,5 @@
+{
+  "name": "atrium-provisioning-pilot-public",
+  "private": true,
+  "type": "module"
+}
