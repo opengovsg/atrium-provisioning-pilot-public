@@ -15,6 +15,4 @@ jobs:
     permissions:
       contents: write
       pull-requests: write
-    uses: opengovsg/atrium-provisioning-workflows/.github/workflows/atrium-provision-s3.yml@d96dc25300d7222c28cbf33aa6889c58d9103fb2
-    with:
-      payload: ${{ inputs.payload }}
+    uses: opengovsg/atrium-provisioning-workflows/.github/workflows/atrium-provision-s3.yml@c4e12e32c7ddc3f59505766d185b34e4b6335f5e
